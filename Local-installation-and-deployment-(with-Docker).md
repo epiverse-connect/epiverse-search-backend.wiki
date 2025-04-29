@@ -2,6 +2,13 @@ This is how to set up and deploy the Epiverse search backend on your local compu
 
 ## Requirements
 
+This was confirmed running with reasonable performance on a machine with:
+
+- 16 Go of RAM
+- 4 cores (8 threads) @ 1.30GHz
+
+It may also run on less powerful machines but it needs to be tested and confirmed.
+
 ## Instructions
 
 ### 1. Run "Calculate embeddings" job

@@ -33,7 +33,11 @@ Rscript -e 'renv::restore("jobs/calculate_embeddings")
 
 #### Run job
 
+You can now run this job with the following command:
 
+```sh
+python jobs/calculate_embeddings/save_embeddings_locally.py
+````
 
 Once the job has run successfully, you should see the following files in your working directory:
 
@@ -42,11 +46,7 @@ Once the job has run successfully, you should see the following files in your wo
 
 ### 2. Run "Fetch universe metadata" job
 
-#### Install requirements
-
-#### Run job
-
-You can now run this job with the following command:
+This job only uses python base libraries and can run directly with the following command:
 
 ```sh
 python jobs/fetch-universe-metadata/save_metadata_locally.py
@@ -61,5 +61,11 @@ Once the job has run successfully, you should see the following file in your wor
 #### Install requirements
 
 #### Copy inputs
+
+You need to copy the 3 files created previously to the `data/` folder:
+
+- `analysis_df.csv`
+- `corpus_embeddings.pth`
+- `metadata.json`
 
 #### Launch app

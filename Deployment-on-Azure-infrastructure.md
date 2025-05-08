@@ -1,0 +1,1 @@
+## Repository folders <-> Azure components mapping

@@ -33,7 +33,9 @@ Rscript -e 'renv::restore("jobs/calculate_embeddings")
 
 #### Run job
 
-Once the job has ran successfully, you should see the following files in your working directory:
+
+
+Once the job has run successfully, you should see the following files in your working directory:
 
 - `analysis_df.csv`: Preprocessed text from documentation files (~10 MB)
 - `corpus_embeddings.pth`: Binary file containing vector embeddings (~1 MB)
@@ -43,6 +45,16 @@ Once the job has ran successfully, you should see the following files in your wo
 #### Install requirements
 
 #### Run job
+
+You can now run this job with the following command:
+
+```sh
+python jobs/fetch-universe-metadata/save_metadata_locally.py
+````
+
+Once the job has run successfully, you should see the following file in your working directory
+
+- `metadata.json`: JSON file containing the tools' metadata that will be appended to the search results (< 100 KB)
 
 ### 3. Launch the FastAPI app
 

@@ -8,13 +8,19 @@
     └── fetch-universe-metadata              # Azure Function 2
 ```
 
+## Architecture diagram
+
 ## Requirements for each component
 
 ### Azure App Service
 
 ### Azure Blob Storage
 
+- Files and sizes:
+- Access frequency:
+
 ### Azure Function 1
+
 
 ### Azure Function 2
 

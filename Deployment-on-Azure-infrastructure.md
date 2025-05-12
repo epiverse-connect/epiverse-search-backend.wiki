@@ -22,7 +22,7 @@
 
 - Access frequency:
   - Files are updated monthly from the Azure Functions described below
-  - Files are read into memory each time the Azure App Service is retstarted
+  - Files are read into memory each time the Azure App Service is restarted
 
 ### Azure Function 1
 

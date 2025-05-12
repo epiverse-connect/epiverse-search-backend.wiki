@@ -17,7 +17,12 @@
 ### Azure Blob Storage
 
 - Files and sizes:
+  - `analysis_df.csv`: Preprocessed text from documentation files (~10 MB)
+  - `corpus_embeddings.pth`: Binary file containing vector embeddings (~1 MB)
+
 - Access frequency:
+  - Files are updated monthly from the Azure Functions described below
+  - Files are read into memory each time the Azure App Service is retstarted
 
 ### Azure Function 1
 

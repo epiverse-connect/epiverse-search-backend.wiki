@@ -21,8 +21,6 @@
 - **Startup behavior**:
   - Loads `corpus_embeddings.pth`, `analysis_df.csv`, and `metadata.json` from Azure Blob Storage into memory at boot
 
----
-
 ### Azure Blob Storage
 
 - **Purpose**: Stores all the intermediate and final data outputs used by the search engine.
@@ -34,8 +32,6 @@
   - `corpus_embeddings.pth`: Binary file containing vector embeddings (~1 MB)
   - `metadata.json`: Metadata about each tool (~150 KB)
 
----
-
 ### Azure Function 1 – `calculate-embeddings`
 
 - **Source**: `jobs/calculate-embeddings`
@@ -44,8 +40,6 @@
   - Recommended: 1 vCPU (no async work) / 4 GB RAM
 - **Duration**: Expected runtime under 5–10 minutes
 - **Stateless**: Yes
-
----
 
 ### Azure Function 2 – `fetch-universe-metadata`
 

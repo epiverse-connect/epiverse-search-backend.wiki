@@ -38,7 +38,7 @@
 - **Trigger**: Timer (monthly CRON schedule)
 - **Memory/CPU requirements**:
   - Recommended: 4 vCPU / 4 GB RAM
-- **Duration**: Expected runtime under 5–10 minutes
+- **Duration**: Expected runtime under 5 minutes
 - **Stateless**: Yes
 
 ### Azure Function 2 – `fetch-universe-metadata`

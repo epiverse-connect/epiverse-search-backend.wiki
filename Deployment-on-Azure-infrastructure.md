@@ -37,7 +37,7 @@
 - **Source**: `jobs/calculate-embeddings`
 - **Trigger**: Timer (monthly CRON schedule)
 - **Memory/CPU requirements**:
-  - Recommended: 1 vCPU (no async work) / 4 GB RAM
+  - Recommended: 4 vCPU / 4 GB RAM
 - **Duration**: Expected runtime under 5–10 minutes
 - **Stateless**: Yes
 

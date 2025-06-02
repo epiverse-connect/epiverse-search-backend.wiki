@@ -54,7 +54,7 @@ python jobs/fetch-universe-metadata/save_metadata_locally.py
 
 Once the job has run successfully, you should see the following file in your working directory
 
-- `metadata.json`: JSON file containing the tools' metadata that will be appended to the search results (< 100 KB)
+- `epipkgs_metadata.json`: JSON file containing the tools' metadata that will be appended to the search results (< 100 KB)
 
 ### 3. Launch the FastAPI app
 
@@ -66,6 +66,6 @@ You need to copy the 3 files created previously to the `data/` folder:
 
 - `analysis_df.csv`
 - `corpus_embeddings.pth`
-- `metadata.json`
+- `epipkgs_metadata.json`
 
 #### Launch app

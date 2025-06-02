@@ -20,7 +20,7 @@ This job is primarily running in python but will also call a subprocess in R, so
 For python, run in a terminal:
 
 ```sh
-pip install -r jobs/calculate_embeddings/requirements.txt
+pip install -r jobs/calculate-embeddings/requirements.txt
 python -m nltk.downloader punkt_tab
 ```
 
@@ -28,7 +28,7 @@ For R, you need to first install R and then run in a terminal:
 
 ```sh
 Rscript -e 'install.packages("renv")'
-Rscript -e 'renv::restore("jobs/calculate_embeddings")
+Rscript -e 'renv::restore("jobs/calculate-embeddings")
 ```
 
 #### Run job
@@ -36,7 +36,7 @@ Rscript -e 'renv::restore("jobs/calculate_embeddings")
 You can now run this job with the following command:
 
 ```sh
-python jobs/calculate_embeddings/save_embeddings_locally.py
+python jobs/calculate-embeddings/save_embeddings_locally.py
 ````
 
 Once the job has run successfully, you should see the following files in your working directory:
